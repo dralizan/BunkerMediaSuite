@@ -1,0 +1,8 @@
+BUNKER MEDIA SUITE - HERRAMIENTAS EXTERNAS
+
+Coloca directamente en este directorio los binarios x64 de:
+1. dovi_tool.exe
+2. mkvmerge.exe, mkvextract.exe y mkvpropedit.exe (MKVToolNix)
+3. La carpeta 'ffmpeg-8.1-full_build' manteniendo 'bin/ffmpeg.exe', 'bin/ffprobe.exe' y 'bin/ffplay.exe'.
+
+Al abrir la app se avisa si falta alguno.

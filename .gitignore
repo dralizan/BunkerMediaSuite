@@ -1,0 +1,11 @@
+# Credenciales y datos locales
+config/config.json
+config/config.json.*
+logs/
+# Binarios externos (se colocan a mano, ver tools/INSTRUCCIONES_ENTORNO.txt)
+tools/*
+!tools/INSTRUCCIONES_ENTORNO.txt
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
